@@ -20,6 +20,7 @@ Spring Boot REST API와 SSE, WebSocket/STOMP를 연동하여 실시간 기능까
 
 ### 개발 정보
 
+- 개발 기간: 2026.06 ~ 2026.08
 - 개발 인원: 1명
 - 담당: Front-end / Back-end
 - 형태: 개인 프로젝트
