@@ -129,9 +129,9 @@ Gourmet_Community_FE
 
 ### 홈 화면
 
-| **홈 화면** |
-| --- |
-| ![홈 화면](./docs/images/login.png) | ![홈 화면](./docs/images/signup.png) |
+| **로그인** | **회원가입** |
+| --- | --- |
+| ![로그인](./docs/images/login.png) | ![회원가입](./docs/images/signup.png) |
 
 <br>
 
@@ -186,7 +186,7 @@ Gourmet_Community_FE
 ### 친구
 
 | **친구 검색 및 추가** | **친구 목록** | **친구 요청** | **친구 수락** |
-| --- | --- |
+| --- | --- | --- | --- |
 | ![친구 검색 및 추가](./docs/images/friendsearch.png) | ![친구 목록](./docs/images/friends.png) | ![친구 요청](./docs/images/friendrequest.png) | ![친구 수락](./docs/images/friendresponse.png) |
 
 <br>
