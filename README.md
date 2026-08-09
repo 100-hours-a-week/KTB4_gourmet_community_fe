@@ -127,45 +127,83 @@ Gourmet_Community_FE
 
 ## 🖥️ 서비스 화면
 
-### 게시판
+### 홈 화면
 
-> 아래 위치에 게시판 메인 또는 게시글 목록 이미지를 추가합니다.
+| **홈 화면** |
+| --- |
+| ![홈 화면](./docs/images/login.png) | ![홈 화면](./docs/images/signup.png) |
 
-```markdown
-![게시판](./docs/images/board.png)
-```
+<br>
 
-### 게시글 상세 및 검색
+### 게시글 목록
 
-> 아래 위치에 게시글 상세 또는 통합 검색 이미지를 추가합니다.
+| **자유 게시판** | **질문 게시판** | **학습 기록** | **프로젝트 모집** |
+| --- | --- | --- | --- |
+| ![자유 게시판](./docs/images/boardsfree.png) | ![질문 게시판](./docs/images/boardsquestion.png) | ![학습 기록](./docs/images/boardsstudy.png) | ![프로젝트 모집](./docs/images/boardsproject.png) |
 
-```markdown
-![게시글 상세 및 검색](./docs/images/post-search.png)
-```
+<br>
+
+### 게시물 작성 / 상세 / 수정 / 삭제
+
+| **게시물 작성** | **게시물 상세** | **게시물 수정** | **게시물 삭제** |
+| --- | --- | --- | --- |
+| ![게시물 작성](./docs/images/postboardfree.png) | ![게시물 상세](./docs/images/postdetail.png) | ![게시물 수정](./docs/images/postedit.png) | ![게시물 삭제](./docs/images/postdelete.png) |
+
+<br>
+
+### 인기 게시글
+
+| **인기 게시글** |
+| --- |
+| ![인기 게시글](./docs/images/hotpost.png) |
+
+<br>
+
+### 댓글 목록 / 등록 / 수정 / 삭제
+
+| **댓글 목록** | **댓글 등록** | **댓글 수정** | **댓글 삭제** |
+| --- | --- | --- | --- |
+| ![댓글 목록](./docs/images/commentlist.png) | ![댓글 등록](./docs/images/commentcreate.png) | ![댓글 수정](./docs/images/commentedit.png) | ![댓글 삭제](./docs/images/commentdelete.png) |
+
+<br>
+
+### 프로필 수정 / 비밀번호 수정 / 회원 탈퇴 / 로그아웃
+
+| **프로필 수정** | **비밀번호 수정** | **회원 탈퇴** | **로그아웃** |
+| --- | --- | --- | --- |
+| ![프로필 수정](./docs/images/profileedit.png) | ![비밀번호 수정](./docs/images/profilepassword.png) | ![회원 탈퇴](./docs/images/deleteuser.png) | ![로그아웃](./docs/images/logout.png) |
+
+<br>
+
+### 통합 검색
+
+| **통합 검색** |
+| --- |
+| ![통합 검색](./docs/images/search.png) |
+
+<br>
 
 ### 친구
 
-> 아래 위치에 친구 검색 및 친구 목록 이미지를 추가합니다.
+| **친구 검색 및 추가** | **친구 목록** | **친구 요청** | **친구 수락** |
+| --- | --- |
+| ![친구 검색 및 추가](./docs/images/friendsearch.png) | ![친구 목록](./docs/images/friends.png) | ![친구 요청](./docs/images/friendrequest.png) | ![친구 수락](./docs/images/friendresponse.png) |
 
-```markdown
-![친구](./docs/images/friends.png)
-```
+<br>
 
 ### 실시간 알림
 
-> 아래 위치에 알림 팝오버 이미지를 추가합니다.
+| **알림 목록** |
+| --- |
+| ![실시간 알림](./docs/images/notification.png) |
 
-```markdown
-![실시간 알림](./docs/images/notifications.png)
-```
+<br>
 
 ### 실시간 채팅
 
-> 아래 위치에 좌측 채팅방 목록과 우측 대화 화면이 함께 보이는 이미지를 추가합니다.
-
-```markdown
-![실시간 채팅](./docs/images/chat.png)
-```
+| **채팅 목록** | **친구별 1:1 채팅** |
+| --- | --- |
+| ![채팅 목록](./docs/images/chats.png) | ![친구별 채팅](./docs/images/chatsid.png) |
 
 ---
 
