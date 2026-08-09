@@ -50,7 +50,7 @@ Spring Boot REST API 및 SSE, WebSocket과 연동했습니다.
 
 ### Back-end
 
-[Back-end GitHub](BE_REPOSITORY_URL)
+[Back-end GitHub](https://github.com/100-hours-a-week/KTB4_gourmet_community_be)
 
 ### 프로젝트 영상
 
