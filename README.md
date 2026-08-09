@@ -56,7 +56,7 @@ Spring Boot REST API와 SSE, WebSocket/STOMP를 연동하여 실시간 기능까
 
 ### 프로젝트 영상
 
-[프로젝트 시연 영상](VIDEO_URL)
+[프로젝트 시연 영상](https://drive.google.com/file/d/1Fiyv7lNETs2dxzbJxfoM5fhiPRzSPUek/view?usp=sharing)
 
 ---
 
